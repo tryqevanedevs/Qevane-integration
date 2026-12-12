@@ -1,0 +1,9 @@
+{
+  "name": "@qevane/integration",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "bash scripts/prepare.sh && bash scripts/run.sh"
+  }
+}
